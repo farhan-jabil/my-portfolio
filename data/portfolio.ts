@@ -48,7 +48,7 @@ export const education: EducationItem[] = [
   {
     degree: "B.Sc. in Computer Science & Engineering",
     institution: "American International University-Bangladesh (AIUB)",
-    year: "2022",
+    year: "2023",
   },
   {
     degree: "Higher Secondary Certificate (HSC)",
